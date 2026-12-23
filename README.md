@@ -4,7 +4,7 @@ A 3D classroom escape game for studying gait biomechanics across 99 levels. Play
 
 ## Play
 
-Open `index.html`, or use the GitHub Pages site after deployment.
+Play at https://adhamhasy.github.io/escape-the-university/
 
 ## Run locally
 
